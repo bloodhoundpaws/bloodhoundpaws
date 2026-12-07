@@ -1,5 +1,5 @@
 ## THE PHANTOMHIVE MANOR
-![m]([https://i.postimg.cc/RhY8HZbh/Tumblr-l-248623376123487.png](https://i.postimg.cc/MHRbhrW3/Tumblr-l-341578904888704.png)) 
+![m]([https://i.postimg.cc/RhY8HZbh/Tumblr-l-248623376123487.png]) 
 
 </img> <p align="center"> my name is caleb! im very socially anxious so please keep that in mind</p>
 
