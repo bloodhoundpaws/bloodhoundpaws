@@ -1,7 +1,6 @@
-## wip
-![m](https://i.postimg.cc/RhY8HZbh/Tumblr-l-248623376123487.png) 
+## THE PHANTOMHIVE MANOR
+![m]([https://i.postimg.cc/RhY8HZbh/Tumblr-l-248623376123487.png](https://i.postimg.cc/MHRbhrW3/Tumblr-l-341578904888704.png)) 
 
-<img align="left"> <img src="https://i.postimg.cc/g0HXgXpX/Tumblr-l-172872091254051.gif" width="40%">
 </img> <p align="center"> my name is caleb! im very socially anxious so please keep that in mind</p>
 
 ![](https://komarev.com/ghpvc/?username=finn1sh&color=lightgrey&style=plastic)
